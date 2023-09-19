@@ -3,7 +3,7 @@ Welcome to the Algo-Video-Recommend wiki!
 0. 算法思维
    * [计算思维三大关：递归、分治、平衡](https://www.bilibili.com/video/BV1sa411P7Fj/?spm_id_from=333.337.search-card.all.click&vd_source=4427e3cd3373414e9f5f95385d2700f1)
 ***
-1. 初级
+1. 入门
 > 1.1 递归
 >    * [《算法图解》chapter 03 - 递归](https://www.bilibili.com/video/BV16u411P7iu/?spm_id_from=333.788&vd_source=4427e3cd3373414e9f5f95385d2700f1)
 >    * [【递归1】递归中的逆向思维](https://www.bilibili.com/video/BV1ux4y1w7Es/?spm_id_from=333.337.search-card.all.click&vd_source=4427e3cd3373414e9f5f95385d2700f1)
@@ -23,6 +23,14 @@ Welcome to the Algo-Video-Recommend wiki!
 > 1.6 贪心
 >    * [《算法图解》chapter 08 - 贪心算法](https://www.bilibili.com/video/BV1eP411a7Cu/?spm_id_from=333.337.search-card.all.click&vd_source=4427e3cd3373414e9f5f95385d2700f1)
 ***
-2. 提高
+2. 线性结构及其算法
+
+***
+
+3. 树形结构及其算法
+
+***
+
+4. 图状结构及其算法
 > 2.4. 动态规划
 >    * [《算法图解》chapter 09 - 动态规划](https://www.bilibili.com/video/BV1Mu4y1k7T8/?spm_id_from=333.337.search-card.all.click&vd_source=4427e3cd3373414e9f5f95385d2700f1)
