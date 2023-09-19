@@ -7,4 +7,5 @@ Welcome to the Algo-Video-Recommend wiki!
    * [【基础算法优化】— 递归的本质](https://www.bilibili.com/video/BV1ux4y1w7Es/?spm_id_from=333.337.search-card.all.click&vd_source=4427e3cd3373414e9f5f95385d2700f1)
 2. 模拟
    * [模拟算法](https://www.bilibili.com/video/BV13W4y1a7be/?spm_id_from=333.337.search-card.all.click&vd_source=4427e3cd3373414e9f5f95385d2700f1)
-3. 贪心 
+3. 贪心
+   * [《算法图解》chapter 08 - 贪心算法](https://www.bilibili.com/video/BV1eP411a7Cu/?spm_id_from=333.337.search-card.all.click&vd_source=4427e3cd3373414e9f5f95385d2700f1)
