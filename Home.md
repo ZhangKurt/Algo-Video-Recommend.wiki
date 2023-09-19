@@ -40,13 +40,13 @@ Welcome to the Algo-Video-Recommend wiki!
 ***
 
 4. 图状结构及其算法
-> 2.4. 动态规划
->    * [《算法图解》chapter 09 - 动态规划](https://www.bilibili.com/video/BV1Mu4y1k7T8/?spm_id_from=333.337.search-card.all.click&vd_source=4427e3cd3373414e9f5f95385d2700f1)
+> 
 
+***
 5. 算法思维
 > 5.1 贪心
 > 
 > 5.2 动态规划
-> 
+>    * [《算法图解》chapter 09 - 动态规划](https://www.bilibili.com/video/BV1Mu4y1k7T8/?spm_id_from=333.337.search-card.all.click&vd_source=4427e3cd3373414e9f5f95385d2700f1) 
 > 5.3 回溯
 > 
