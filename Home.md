@@ -24,6 +24,11 @@ Welcome to the Algo-Video-Recommend wiki!
 >    * [《算法图解》chapter 08 - 贪心算法](https://www.bilibili.com/video/BV1eP411a7Cu/?spm_id_from=333.337.search-card.all.click&vd_source=4427e3cd3373414e9f5f95385d2700f1)
 ***
 2. 线性结构及其算法
+> 2.0 线性结构概念
+> 2.1 数组
+> 2.2 链表
+> 2.3 栈
+> 2.4 队列
 
 ***
 
