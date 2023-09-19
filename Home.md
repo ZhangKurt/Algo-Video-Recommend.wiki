@@ -20,9 +20,15 @@ Welcome to the Algo-Video-Recommend wiki!
 > 
 > 1.5 模拟
 >    * [模拟算法](https://www.bilibili.com/video/BV13W4y1a7be/?spm_id_from=333.337.search-card.all.click&vd_source=4427e3cd3373414e9f5f95385d2700f1)
-> 1.6 贪心
->    * [《算法图解》chapter 08 - 贪心算法](https://www.bilibili.com/video/BV1eP411a7Cu/?spm_id_from=333.337.search-card.all.click&vd_source=4427e3cd3373414e9f5f95385d2700f1)
+> 1.6 前缀和和差分
+> 
+> 1.7 构造
+> 
+> 1.8 高精度
+> 
+
 ***
+
 2. 线性结构及其算法
 > 2.0 线性结构概念
 > 2.1 数组
@@ -45,6 +51,7 @@ Welcome to the Algo-Video-Recommend wiki!
 ***
 5. 算法思维
 > 5.1 贪心
+>    * [《算法图解》chapter 08 - 贪心算法](https://www.bilibili.com/video/BV1eP411a7Cu/?spm_id_from=333.337.search-card.all.click&vd_source=4427e3cd3373414e9f5f95385d2700f1)
 > 
 > 5.2 动态规划
 >    * [《算法图解》chapter 09 - 动态规划](https://www.bilibili.com/video/BV1Mu4y1k7T8/?spm_id_from=333.337.search-card.all.click&vd_source=4427e3cd3373414e9f5f95385d2700f1) 
