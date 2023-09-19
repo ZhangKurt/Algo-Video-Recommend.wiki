@@ -1,4 +1,5 @@
 Welcome to the Algo-Video-Recommend wiki!
+
 0. 算法思维
    * [计算思维三大关：递归、分治、平衡](https://www.bilibili.com/video/BV1sa411P7Fj/?spm_id_from=333.337.search-card.all.click&vd_source=4427e3cd3373414e9f5f95385d2700f1)
 1. 递归
