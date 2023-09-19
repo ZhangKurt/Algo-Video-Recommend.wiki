@@ -6,4 +6,5 @@ Welcome to the Algo-Video-Recommend wiki!
    * [【递归3】递归树与时间复杂度](https://www.bilibili.com/video/BV1TY411Z7Bj/?spm_id_from=333.788.recommend_more_video.1&vd_source=4427e3cd3373414e9f5f95385d2700f1)
    * [【基础算法优化】— 递归的本质](https://www.bilibili.com/video/BV1ux4y1w7Es/?spm_id_from=333.337.search-card.all.click&vd_source=4427e3cd3373414e9f5f95385d2700f1)
 2. 模拟
+   * [模拟算法](https://www.bilibili.com/video/BV13W4y1a7be/?spm_id_from=333.337.search-card.all.click&vd_source=4427e3cd3373414e9f5f95385d2700f1)
 3. 贪心 
